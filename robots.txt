@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://butyavk.github.io/sitemap.xml
+Sitemap: https://butyavk.github.io/system-design/sitemap-index.xml
